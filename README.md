@@ -7,7 +7,7 @@ chats y avisos **en tiempo real**.
 ## Descargar
 
 📱 **Android:** descarga `PawAlert.apk` en
-[Releases](https://github.com/christiaaandiooor/pawalert/releases/latest),
+[Releases](https://github.com/christiaaandiooor/pawalert/releases),
 ábrelo en el teléfono y acepta "Instalar apps de origen desconocido".
 
 Sin servidor puedes probarla con **"Probar sin servidor (modo demo)"**.
